@@ -10,10 +10,18 @@ the website picks up the new numbers. Nothing is typed in by hand.
 import shutil
 import pandas as pd
 
-for name in ["gap_check", "dupes", "tableau_products"]:
+for name in ["dupes", "tableau_products"]:
     shutil.copy(f"output/{name}.csv", f"docs/data/{name}.csv")
 tiers = pd.read_csv("output/q1_rating_by_price_tier.csv")
 tiers.to_csv("docs/data/tiers.csv", index=False)
+
+# One row per product type: the luck check from step 4 next to the averages
+# from the SQL in step 2.
+averages = pd.read_csv("output/q3_gap_by_product_type.csv")
+types = pd.read_csv("output/gap_check.csv").merge(
+    averages[["product_type", "budget_price", "pricey_price", "budget_rating", "pricey_rating"]],
+    on="product_type")
+types.to_csv("docs/data/types.csv", index=False)
 
 # One row holding the headline numbers at the top of the page.
 gaps = pd.read_csv("output/gap_check.csv")

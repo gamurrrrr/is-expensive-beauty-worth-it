@@ -68,4 +68,4 @@ The answers are saved in the `output` folder and open in Excel or Google Sheets.
 
 [Sephora Products and Skincare Reviews](https://github.com/nadyinky/sephora-analysis) by nadyinky, MIT licence (see `data/DATA_LICENSE`).
 
-The website also uses [D3](https://d3js.org) for the charts and the [Fraunces](https://github.com/undercasetype/Fraunces) font. Their licences are in `docs/vendor`.
+The website also uses [D3](https://d3js.org) for the charts and the Unbounded and Outfit fonts. Their licences are in `docs/vendor`.

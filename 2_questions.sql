@@ -12,7 +12,7 @@ SELECT category,
        price_tier,
        COUNT(*)                 AS products,
        ROUND(AVG(price_usd), 2) AS average_price,
-       ROUND(AVG(rating), 3)    AS average_rating
+       ROUND(AVG(rating), 4)    AS average_rating
 FROM products
 GROUP BY category, price_tier
 ORDER BY category, average_price;
