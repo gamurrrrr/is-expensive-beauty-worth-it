@@ -41,6 +41,8 @@ body{margin:0;background:#fff}
 .ss .ss-pick{border-top:2px solid var(--ink);margin-top:18px;padding-top:14px}
 .ss .ss-pick b{font-weight:600}
 
+.ss .ss-stick.save{font-size:clamp(1.6rem,4.1vw,3.1rem)}
+
 /* The palette of all product types */
 .ss .ss-pal{display:grid;grid-template-columns:3fr 2fr;gap:14px}
 .ss .ss-tray:last-child{grid-column:1/-1}
@@ -108,6 +110,7 @@ body{margin:0;background:#fff}
   .ss .ss-stage{grid-template-columns:minmax(0,1fr);gap:20px}
   .ss .ss-pic{max-width:330px}
   .ss .ss-stick{font-size:1.3rem}
+  .ss .ss-stick.save{font-size:2rem}
   .ss .ss-pal{grid-template-columns:minmax(0,1fr)}
   .ss .ss-climb{min-height:0}
 }

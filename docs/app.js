@@ -84,7 +84,7 @@ page.draw('stage',el=>{
   const t=types.find(r=>r.product_type===chosen); if(!t) return;
   const word=WORD[t.verdict], pic=add(el,'div','ss-pic');
   addDrawing(pic,chosen);
-  add(pic,'div','ss-stick',word);
+  add(pic,'div','ss-stick '+word,word);
   const say=add(el,'div');
   add(say,'p','ss-type',chosen);
   add(say,'p','ss-why',WHY[word]);
