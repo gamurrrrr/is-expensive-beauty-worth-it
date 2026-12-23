@@ -1,0 +1,30 @@
+category,product_type,products,budget_price,pricey_price,budget_rating,pricey_rating,rating_gap
+Makeup,Foundation,142,30.26,58.69,3.969,4.206,0.237
+Makeup,Blush,72,20.35,38.6,4.25,4.464,0.214
+Makeup,Eyebrow,97,19.03,34.48,4.065,4.274,0.21
+Makeup,Lipstick,133,20.19,45.62,4.187,4.393,0.206
+Makeup,Eye Palettes,83,36.78,87.38,4.204,4.389,0.185
+Makeup,Eyeshadow,56,17.39,43.19,4.084,4.269,0.185
+Skincare,Face Serums,321,22.46,119.19,4.201,4.375,0.174
+Skincare,Face Wash & Cleansers,171,20.14,52.53,4.232,4.393,0.161
+Makeup,Mascara,138,21.34,40.59,3.897,4.053,0.156
+Skincare,Exfoliators,36,30.35,78.0,4.395,4.546,0.151
+Makeup,Bronzer,49,23.93,49.94,4.228,4.358,0.13
+Makeup,Lip Balm & Treatment,66,14.23,39.25,3.956,4.08,0.124
+Makeup,Highlighter,73,22.44,49.54,4.175,4.287,0.112
+Makeup,Concealer,77,21.96,35.11,4.156,4.264,0.108
+Skincare,Mists & Essences,41,17.46,119.29,4.334,4.429,0.095
+Skincare,Moisturizers,294,34.45,126.01,4.23,4.324,0.095
+Makeup,Face Primer,96,28.69,56.33,4.165,4.255,0.09
+Skincare,Eye Creams & Treatments,143,34.45,102.39,4.062,4.146,0.084
+Skincare,Facial Peels,40,20.87,85.57,4.484,4.562,0.078
+Makeup,Lip Gloss,61,16.52,31.59,4.22,4.296,0.075
+Makeup,False Eyelashes,32,11.0,30.75,4.216,4.276,0.06
+Skincare,Toners,54,18.44,51.33,4.311,4.369,0.058
+Skincare,Face Oils,56,28.76,100.6,4.321,4.355,0.033
+Skincare,Face Masks,99,20.88,85.64,4.318,4.321,0.004
+Makeup,Setting Spray & Powder,87,26.02,47.26,4.184,4.183,-0.001
+Skincare,Face Sunscreen,73,28.62,58.44,4.154,4.142,-0.013
+Skincare,Lip Balms & Treatments,52,10.12,37.69,4.084,4.03,-0.055
+Makeup,Eyeliner,108,18.24,30.64,4.041,3.932,-0.109
+Makeup,Lip Liner,34,14.6,27.45,4.48,4.238,-0.241
