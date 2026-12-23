@@ -272,7 +272,7 @@ paint();
 // shared code ends
 
 // Load the data files, then draw. Redraw if the window changes width.
-Promise.all(Object.entries(FILES).map(async([id,file])=>{loaded[id]=await d3.csv(`data/${file}.csv`);}))
+Promise.all(Object.entries(FILES).map(async([id,file])=>{loaded[id]=await d3.csv(`data/${file}.csv?v=3`);}))
   .then(()=>{status='ok';},()=>{status='error';})
   .then(drawAll);
 let width=window.innerWidth, timer;
