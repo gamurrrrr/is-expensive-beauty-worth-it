@@ -3,6 +3,12 @@
 @font-face{font-family:"Outfit";src:url("vendor/outfit-latin-wght-normal.woff2") format("woff2");font-weight:100 900;font-display:swap}
 body{margin:0;background:#fff}
 
+/* The button back to the portfolio */
+.back{position:fixed;z-index:10;left:max(16px,env(safe-area-inset-left));bottom:max(16px,env(safe-area-inset-bottom));display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border:2px solid #fff;border-radius:99px;background:#141114;color:#fff;font:600 17px/1 "Outfit",system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 16px rgb(0 0 0 / .28)}
+.back:hover{background:#fff;color:#141114;border-color:#141114}
+.back:focus-visible{outline:3px solid #141114;outline-offset:3px}
+.ss footer{padding-bottom:110px!important}
+
 /* --shade is the colour of the product type you picked. app.js changes it,
    and everything that uses it changes colour together. */
 .ss{--shade:#ff4f5e;--ink:#141114;--soft:#5d565c;--line:#dcd6da;color-scheme:light;background:#fff;color:var(--ink);font:400 17px/1.5 "Outfit",system-ui,sans-serif;overflow-x:clip}
