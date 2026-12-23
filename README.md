@@ -2,6 +2,8 @@
 
 I compared the prices and customer ratings of **2,784 Sephora products** to see whether paying more gets you something people like more, then searched for cheaper products with similar ingredient lists.
 
+**[See the interactive website](https://gamurrrrr.github.io/is-expensive-beauty-worth-it/)**
+
 ## What I found
 
 1. **Pricey products are rated only slightly higher.** The gap is 0.10 stars in skincare and 0.13 in makeup, out of 5. If you pick one pricey and one budget product of the same type at random, the pricey one has the better rating about 61% of the time. A coin toss would be 50%.
@@ -32,7 +34,8 @@ A score of 100 means the same ingredient list in the same order. Two random prod
 | 2 | `2_run_questions.py` | Python + SQLite | Sends those questions to a small free database and saves the answers. |
 | 3 | `3_find_dupes.py` | Python | Compares 180,108 pairs of ingredient lists to find cheaper lookalikes. Comparing text like this is awkward in SQL. |
 | 4 | `4_check_and_chart.py` | Python | Checks which differences could just be luck, and draws the charts. |
-| 5 | `tableau_guide.md` | Tableau Public | Shows how to build your own dashboard by dragging and dropping. |
+| 5 | `5_build_website.py` and `docs/` | HTML, CSS, JavaScript | The interactive website. The Python script copies the results into the `docs` folder, and GitHub Pages turns that folder into a website for free. |
+| Extra | `tableau_guide.md` | Tableau Public | Shows how to build your own dashboard by dragging and dropping. |
 
 Two choices matter most:
 
@@ -49,6 +52,7 @@ python 1_clean_data.py
 python 2_run_questions.py
 python 3_find_dupes.py
 python 4_check_and_chart.py
+python 5_build_website.py
 ```
 
 The answers are saved in the `output` folder and open in Excel or Google Sheets.
@@ -63,3 +67,5 @@ The answers are saved in the `output` folder and open in Excel or Google Sheets.
 ## Where the data comes from
 
 [Sephora Products and Skincare Reviews](https://github.com/nadyinky/sephora-analysis) by nadyinky, MIT licence (see `data/DATA_LICENSE`).
+
+The website also uses [D3](https://d3js.org) for the charts and the [Fraunces](https://github.com/undercasetype/Fraunces) font. Their licences are in `docs/vendor`.

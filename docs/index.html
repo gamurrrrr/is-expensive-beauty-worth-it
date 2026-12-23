@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is expensive beauty really better?</title>
+<meta name="description" content="I compared 2,784 Sephora products to see if paying more gets better ratings. Play the guessing game, look up your products and find cheaper lookalikes.">
+<meta property="og:title" content="Is expensive beauty really better?">
+<meta property="og:description" content="I compared 2,784 Sephora products to see if paying more gets better ratings. Play the guessing game, look up your products and find cheaper lookalikes.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Ccircle cx='48' cy='48' r='48' fill='%236d1a3c'/%3E%3Cpath d='M34 54h28v30H34z' fill='%232f0c1b'/%3E%3Cpath d='M37 40h22v16H37z' fill='%23e9b872'/%3E%3Cpath d='M39 41V13q17 3 18 17v11z' fill='%23e2426f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bp">
+  <header class="bp-hero">
+    <div>
+      <h1>Is expensive beauty really better?</h1>
+      <p>Only a little. Across <span data-draw="n">—</span> Sephora products, pricey ones score just <b data-draw="gapS">—</b> stars higher than budget ones in skincare and <b data-draw="gapM">—</b> in makeup.</p>
+    </div>
+    <svg viewBox="0 0 430 300" role="img" aria-label="Drawing of a serum bottle, a lipstick, a cream jar and a blush compact on a shelf">
+      <circle cx="222" cy="142" r="132" fill="#8d2450"/>
+      <rect x="14" y="262" width="402" height="10" rx="5" fill="#e9b872"/>
+      <rect x="62" y="136" width="66" height="126" rx="12" fill="#f3a9b8"/><rect x="62" y="172" width="66" height="50" fill="#fff3ec"/><path d="M74 186h42M74 197h30M74 208h36" stroke="#8d2450" stroke-width="3" stroke-linecap="round"/>
+      <rect x="78" y="114" width="34" height="24" rx="4" fill="#e9b872"/><path d="M84 114V86a11 11 0 0 1 22 0v28z" fill="#fff3ec"/>
+      <rect x="164" y="186" width="52" height="76" rx="6" fill="#2f0c1b"/><rect x="169" y="150" width="42" height="38" fill="#e9b872"/><path d="M174 152V84q30 4 32 34v34z" fill="#e2426f"/><path d="M174 84q30 4 32 34-20-4-32-34z" fill="#f3a9b8"/>
+      <path d="M246 212h76v38a12 12 0 0 1-12 12h-52a12 12 0 0 1-12-12z" fill="#fff3ec"/><rect x="241" y="190" width="86" height="25" rx="6" fill="#e9b872"/><path d="M262 238h44" stroke="#8d2450" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="368" cy="160" r="40" fill="#2f0c1b"/><circle cx="368" cy="160" r="31" fill="#dbeaf0"/><path d="M350 172l28-28M362 178l20-20" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M328 210a40 40 0 0 0 80 0z" transform="translate(0 12)" fill="#2f0c1b"/><rect x="328" y="202" width="80" height="22" rx="6" fill="#f3a9b8"/>
+      <path d="M38 62l5 13 13 5-13 5-5 13-5-13-13-5 13-5zM318 40l4 11 11 4-11 4-4 11-4-11-11-4 11-4zM146 30l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#e9b872"/>
+    </svg>
+  </header>
+
+  <section class="bp-card bp-game" id="game">
+    <h2>Which one did buyers like more?</h2>
+    <p class="bp-sub">One is from the pricey third and one is from the budget third. Pick the one you think has the better rating.</p>
+    <div class="bp-gamebox" data-draw="game"></div>
+  </section>
+
+  <section class="bp-kpis">
+    <div class="bp-card" id="kpi-blind">
+      <p>Pricey beats budget</p>
+      <div class="bp-big" data-draw="blind">—</div>
+      <p class="bp-sub">of the time, if you pick one of each at random from the same product type. A coin toss would be 50%.</p>
+    </div>
+    <div class="bp-card" id="kpi-types">
+      <p>Product types where pricey clearly rates higher</p>
+      <div class="bp-big"><span data-draw="clear">—</span> of <span data-draw="types">—</span></div>
+      <p class="bp-sub">For the rest, the difference is small enough that it could be luck.</p>
+    </div>
+    <div class="bp-card" id="kpi-dupes">
+      <p>Pricey products with a cheaper lookalike</p>
+      <div class="bp-big"><span data-draw="matched">—</span> of <span data-draw="checked">—</span></div>
+      <p class="bp-sub">Similar ingredient list, at least 40% cheaper, and rated about as well.</p>
+    </div>
+  </section>
+
+  <section class="bp-card" id="tiers">
+    <h2>The middle shelf is about as good as the top shelf</h2>
+    <p class="bp-sub">Average rating out of 5. Products are split into cheapest third, middle third and dearest third within their own type, so a lip balm is only compared with lip balms.</p>
+    <div class="bp-two">
+      <div><h3>Skincare</h3><div class="bp-chart" data-draw="tierS"></div></div>
+      <div><h3>Makeup</h3><div class="bp-chart" data-draw="tierM"></div></div>
+    </div>
+  </section>
+
+  <section class="bp-card" id="gaps">
+    <h2>When is it worth paying more?</h2>
+    <p class="bp-sub">Pricey rating minus budget rating, in stars. Right of zero means pricey ones rate higher. The line is the likely range: if it touches zero, the gap could be luck. When you check 29 types at once, one or two will look special by accident, so the gold ones only get a maybe.</p>
+    <div class="bp-legend">
+      <span><i data-key="yes"></i>Pricey rates higher</span>
+      <span><i data-key="maybe"></i>Maybe, could be luck</span>
+      <span><i data-key="no"></i>No clear difference</span>
+    </div>
+    <div class="bp-chart bp-tall" data-draw="gaps"></div>
+  </section>
+
+  <section class="bp-card" id="explore">
+    <h2>Look up your own products</h2>
+    <p class="bp-sub">Each dot is one product. Best value sits top left: high rating, low price. Point at or tap a dot to see what it is.</p>
+    <div class="bp-pick"><label for="bp-type">Product type</label>
+      <select id="bp-type" data-draw="pick"></select></div>
+    <div class="bp-chart" style="min-height:360px" data-draw="scatter"></div>
+    <h3 style="margin-top:var(--gap-xl)">Best rated budget picks of this type</h3>
+    <p class="bp-sub">From the cheapest third, with at least 100 reviews.</p>
+    <div class="bp-cards" data-draw="gems"></div>
+  </section>
+
+  <section class="bp-card" id="dupes">
+    <h2>Cheaper lookalikes, face to face</h2>
+    <p class="bp-sub">Match score: 100 means the same ingredient list in the same order. Two random products of the same type from different brands usually score about 3. Brands do not publish exact amounts, and shades differ, so treat these as "worth trying", not "identical".</p>
+    <div class="bp-faces" data-draw="faces"></div>
+    <details><summary>See every lookalike in a table</summary>
+    <div class="bp-scroll"><table>
+      <thead><tr><th>Type</th><th>Pricey one</th><th class="bp-num">Price</th><th class="bp-num">Rating</th><th>Cheaper one</th><th class="bp-num">Price</th><th class="bp-num">Rating</th><th class="bp-num">Match</th></tr></thead>
+      <tbody data-draw="dupes"></tbody></table></div>
+    </details>
+  </section>
+
+  <section class="bp-card" id="notes">
+    <h2>Good to know</h2>
+    <ul>
+      <li>Prices and ratings were collected from Sephora's US site around March 2023, so today's prices will differ.</li>
+      <li>Ratings show how happy buyers were, not whether a product works better. People who pay a lot may expect more, or want to feel it was worth it.</li>
+      <li>Some cheaper lookalikes have no size listed, so check you are not just getting a smaller amount.</li>
+      <li>Data: Sephora Products and Skincare Reviews by nadyinky, MIT licence. Gift sets, minis, tools and products with under 30 reviews are left out.</li>
+      <li>The product drawings are illustrations made for this page, not photos of the real packaging.</li>
+    </ul>
+  </section>
+  <footer>Want to see how it was made? The <a href="https://github.com/gamurrrrr/is-expensive-beauty-worth-it">code and step-by-step explanation</a> are on GitHub.</footer>
+</div>
+<script src="vendor/d3.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
